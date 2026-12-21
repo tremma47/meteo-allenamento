@@ -1,15 +1,15 @@
 {
  "versione": 2,
  "tipo": "verdetto",
- "pianificato": "15:30",
- "fotografato": "2026-12-21 15:32",
+ "pianificato": "17:30",
+ "fotografato": "2026-12-21 17:32",
  "eseguito_da": "github-actions",
  "controlli": [
   "15:30",
   "17:30"
  ],
  "data": "2026-12-21",
- "controllo": "2026-12-21 15:32",
+ "controllo": "2026-12-21 17:32",
  "campo": "Campo sportivo Paolo Borsellino",
  "bollettino": {
   "nome": "20261221_1431",
@@ -40,86 +40,86 @@
  "radar": {
   "fotogrammi": [
    {
-    "ora": "14:30",
+    "ora": "16:30",
+    "entro": {
+     "10": 53,
+     "25": 269,
+     "50": 517,
+     "100": 4589
+    },
+    "vicina_km": 6,
+    "direzione": "NE"
+   },
+   {
+    "ora": "16:40",
+    "entro": {
+     "10": 0,
+     "25": 0,
+     "50": 3,
+     "100": 2908
+    },
+    "vicina_km": 50,
+    "direzione": "SE"
+   },
+   {
+    "ora": "16:50",
     "entro": {
      "10": 0,
      "25": 0,
      "50": 0,
-     "100": 4950
+     "100": 991
     },
-    "vicina_km": 61,
-    "direzione": "S"
+    "vicina_km": 51,
+    "direzione": "NE"
    },
    {
-    "ora": "14:40",
+    "ora": "17:00",
     "entro": {
      "10": 0,
      "25": 0,
-     "50": 163,
-     "100": 4558
+     "50": 160,
+     "100": 1012
     },
-    "vicina_km": 44,
-    "direzione": "SO"
+    "vicina_km": 38,
+    "direzione": "SE"
    },
    {
-    "ora": "14:50",
+    "ora": "17:10",
     "entro": {
      "10": 0,
      "25": 0,
-     "50": 289,
-     "100": 4439
+     "50": 0,
+     "100": 669
     },
-    "vicina_km": 37,
-    "direzione": "SO"
+    "vicina_km": 56,
+    "direzione": "NE"
    },
    {
-    "ora": "15:00",
+    "ora": "17:20",
     "entro": {
      "10": 0,
      "25": 0,
-     "50": 836,
-     "100": 4868
+     "50": 0,
+     "100": 754
     },
-    "vicina_km": 31,
-    "direzione": "SO"
+    "vicina_km": 57,
+    "direzione": "NE"
    },
    {
-    "ora": "15:10",
+    "ora": "17:30",
     "entro": {
      "10": 0,
-     "25": 67,
-     "50": 2041,
-     "100": 6573
+     "25": 0,
+     "50": 0,
+     "100": 1239
     },
-    "vicina_km": 22,
-    "direzione": "SO"
-   },
-   {
-    "ora": "15:20",
-    "entro": {
-     "10": 0,
-     "25": 330,
-     "50": 2444,
-     "100": 7383
-    },
-    "vicina_km": 17,
-    "direzione": "SO"
-   },
-   {
-    "ora": "15:30",
-    "entro": {
-     "10": 0,
-     "25": 400,
-     "50": 2559,
-     "100": 7790
-    },
-    "vicina_km": 14,
-    "direzione": "S"
+    "vicina_km": 57,
+    "direzione": "NE"
    }
   ],
   "tessere_mancanti": 0,
   "km_per_pixel": 0.48,
-  "aggiornato": "15:30",
+  "aggiornato": "17:30",
   "ritardo_min": 2
  },
  "radar_errore": null,
@@ -152,21 +152,20 @@
    "segnali": [
     "allerta GIALLA per temporali",
     "ICON-2I ha cambiato idea rispetto a ieri (0,0 → 6,0 mm nella fascia)",
-    "pioggia comparsa entro 25 km dal campo nell'ultima ora",
     "aria instabile (CAPE fino a 760 J/kg, soglia 400)"
    ],
    "icon2i_oggi_ieri_mm": [
     6.0,
     0
    ],
-   "temperatura": 12.690000000000001,
+   "temperatura": 12.72,
    "abbigliamento": "felpa e k-way per la pioggia",
-   "probabilita_pioggia": 54,
+   "probabilita_pioggia": 55,
    "conferma": null,
    "nota_instabilita": null,
    "coach": {
     "stato": "in_programma",
-    "letto": "15:32",
+    "letto": "17:32",
     "in_programma": [
      "Allenamento MiniFlag 18:30-20:00"
     ],
@@ -180,7 +179,7 @@
    "esito": "NON PREVEDIBILE",
    "titolo": "temporali possibili",
    "motivi": [
-    "Temporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (0,0 → 6,0 mm nella fascia); pioggia comparsa entro 25 km dal campo nell'ultima ora; aria instabile (CAPE fino a 760 J/kg, soglia 400).",
+    "Temporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (0,0 → 6,0 mm nella fascia); aria instabile (CAPE fino a 760 J/kg, soglia 400).",
     "Si va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.",
     "Abbigliamento: felpa e k-way per la pioggia (13 °C previsti).",
     "Conferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.",
@@ -200,21 +199,20 @@
    "segnali": [
     "allerta GIALLA per temporali",
     "ICON-2I ha cambiato idea rispetto a ieri (0,0 → 6,0 mm nella fascia)",
-    "pioggia comparsa entro 25 km dal campo nell'ultima ora",
     "aria instabile (CAPE fino a 760 J/kg, soglia 400)"
    ],
    "icon2i_oggi_ieri_mm": [
     6.0,
     0
    ],
-   "temperatura": 12.690000000000001,
+   "temperatura": 12.72,
    "abbigliamento": "felpa e k-way per la pioggia",
-   "probabilita_pioggia": 54,
+   "probabilita_pioggia": 55,
    "conferma": null,
    "nota_instabilita": null,
    "coach": {
     "stato": "in_programma",
-    "letto": "15:32",
+    "letto": "17:32",
     "in_programma": [
      "Allenamento Under 13 18:30-20:00",
      "Allenamento Under 15 18:30-20:00"
@@ -255,14 +253,14 @@
     2.0,
     9.7
    ],
-   "temperatura": 12.330000000000002,
+   "temperatura": 12.31,
    "abbigliamento": "felpa e k-way per la pioggia",
    "probabilita_pioggia": 54,
    "conferma": null,
    "nota_instabilita": null,
    "coach": {
     "stato": "in_programma",
-    "letto": "15:32",
+    "letto": "17:32",
     "in_programma": [
      "Allenamento Senior Femminile 20:30-22:00"
     ],
@@ -302,20 +300,20 @@
     2.0,
     9.7
    ],
-   "temperatura": 12.330000000000002,
+   "temperatura": 12.31,
    "abbigliamento": "felpa e k-way per la pioggia",
    "probabilita_pioggia": 54,
    "conferma": null,
    "nota_instabilita": null,
    "coach": {
     "stato": "non_tracciato",
-    "letto": "15:32"
+    "letto": "17:32"
    }
   }
  ],
- "testo": "METEO ALLENAMENTO · lunedì 21/12/2026 · controllo delle 15:32\nCampo sportivo Paolo Borsellino · zona allerta: Nord-Occidentale e isole Egadi e Ustica\nALLERTA per il 21/12 (bollettino DPC del 21/12 14:31, parte «oggi»): temporali GIALLA · idrogeologico GIALLA · idraulico NESSUNA\n\nMINI FLAG + UNDER 10 · 18:30-20:00\n>> NON PREVEDIBILE · allerta GIALLA temporali\nAllerta GIALLA per temporali sulla zona: non si annulla in anticipo, si decide alle 15:30 col bollettino del giorno. Con temporali possibili il punto non è prevedibile.\nPioggia prevista da 2 modelli su 5 (si annulla da 3): nei giorni di temporali i modelli non sanno dire dove.\nDecisione da comunicare entro le 15:30.\nAbbigliamento: felpa e k-way per la pioggia (13 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 19-20: ICON-2I 6,0 · ICON-EU 0,0 · ECMWF 0,2 · GFS 0,0 · UKMO 6,7\n\nUNDER 13 + UNDER 15 · 18:30-20:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (0,0 → 6,0 mm nella fascia); pioggia comparsa entro 25 km dal campo nell'ultima ora; aria instabile (CAPE fino a 760 J/kg, soglia 400).\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (13 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 19-20: ICON-2I 6,0 · ICON-EU 0,0 · ECMWF 0,2 · GFS 0,0 · UKMO 6,7\n\nSENIOR FEMMINILE · 20:30-22:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (9,7 → 2,0 mm nella fascia); aria instabile (CAPE fino a 760 J/kg, soglia 400).\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (12 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 21-22: ICON-2I 2,0 · ICON-EU 0,0 · ECMWF 0,3 · GFS 1,3 · UKMO 0,4\n\nSENIOR M · 20:30-22:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (9,7 → 2,0 mm nella fascia); aria instabile (CAPE fino a 760 J/kg, soglia 400).\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (12 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 21-22: ICON-2I 2,0 · ICON-EU 0,0 · ECMWF 0,3 · GFS 1,3 · UKMO 0,4\n\nRADAR 14:30→15:30: pioggia entro 10 km: no · entro 25 km: sì · eco più vicina a 14 km verso S · area entro 100 km: 4950→7790 pixel (1 px ≈ 0,48 km). Vale nelle 3 ore prima dell'inizio; con celle in formazione non dice dove pioverà.\nFULMINI: nessuna fonte leggibile in automatico. Prima di uscire e al campo guarda la mappa: https://www.lightningmaps.org/?lang=it#m=oss;t=3;s=0;o=0;b=;ts=0;y=38.1434;x=13.3508;z=9;d=2;dl=2;dc=0;\n  Fulmine visto o sentito = tutti fuori dal campo, qualunque sia il verdetto.\nFONTI: bollettino ok · modelli 5/5 · radar ok\nProssimo controllo previsto alle 17:30.",
+ "testo": "METEO ALLENAMENTO · lunedì 21/12/2026 · controllo delle 17:32\nCampo sportivo Paolo Borsellino · zona allerta: Nord-Occidentale e isole Egadi e Ustica\nALLERTA per il 21/12 (bollettino DPC del 21/12 14:31, parte «oggi»): temporali GIALLA · idrogeologico GIALLA · idraulico NESSUNA\n\nMINI FLAG + UNDER 10 · 18:30-20:00\n>> NON PREVEDIBILE · allerta GIALLA temporali\nAllerta GIALLA per temporali sulla zona: non si annulla in anticipo, si decide alle 15:30 col bollettino del giorno. Con temporali possibili il punto non è prevedibile.\nPioggia prevista da 2 modelli su 5 (si annulla da 3): nei giorni di temporali i modelli non sanno dire dove.\nDecisione da comunicare entro le 15:30.\nAbbigliamento: felpa e k-way per la pioggia (13 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 19-20: ICON-2I 6,0 · ICON-EU 0,0 · ECMWF 0,2 · GFS 0,0 · UKMO 6,7\n\nUNDER 13 + UNDER 15 · 18:30-20:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (0,0 → 6,0 mm nella fascia); aria instabile (CAPE fino a 760 J/kg, soglia 400).\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (13 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 19-20: ICON-2I 6,0 · ICON-EU 0,0 · ECMWF 0,2 · GFS 0,0 · UKMO 6,7\n\nSENIOR FEMMINILE · 20:30-22:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (9,7 → 2,0 mm nella fascia); aria instabile (CAPE fino a 760 J/kg, soglia 400).\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (12 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 21-22: ICON-2I 2,0 · ICON-EU 0,0 · ECMWF 0,3 · GFS 1,3 · UKMO 0,4\n\nSENIOR M · 20:30-22:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (9,7 → 2,0 mm nella fascia); aria instabile (CAPE fino a 760 J/kg, soglia 400).\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (12 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 21-22: ICON-2I 2,0 · ICON-EU 0,0 · ECMWF 0,3 · GFS 1,3 · UKMO 0,4\n\nRADAR 16:30→17:30: pioggia entro 10 km: no · entro 25 km: no · eco più vicina a 57 km verso NE · area entro 100 km: 4589→1239 pixel (1 px ≈ 0,48 km). Vale nelle 3 ore prima dell'inizio; con celle in formazione non dice dove pioverà.\nFULMINI: nessuna fonte leggibile in automatico. Prima di uscire e al campo guarda la mappa: https://www.lightningmaps.org/?lang=it#m=oss;t=3;s=0;o=0;b=;ts=0;y=38.1434;x=13.3508;z=9;d=2;dl=2;dc=0;\n  Fulmine visto o sentito = tutti fuori dal campo, qualunque sia il verdetto.\nFONTI: bollettino ok · modelli 5/5 · radar ok",
  "decisione_alle": null,
- "prossimo_controllo": "17:30",
+ "prossimo_controllo": null,
  "prossimi_allenamenti": [
   {
    "data": "2026-12-21",
@@ -475,7 +473,7 @@
   }
  ],
  "calendario": {
-  "letto": "15:32",
+  "letto": "17:32",
   "scheda": "https://golee.it/clubs/sharks-football-asd",
   "errore": null,
   "allenamenti_oggi": [

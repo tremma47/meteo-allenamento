@@ -1,4 +1,4 @@
-METEO ALLENAMENTO · lunedì 21/12/2026 · controllo delle 15:32
+METEO ALLENAMENTO · lunedì 21/12/2026 · controllo delle 17:32
 Campo sportivo Paolo Borsellino · zona allerta: Nord-Occidentale e isole Egadi e Ustica
 ALLERTA per il 21/12 (bollettino DPC del 21/12 14:31, parte «oggi»): temporali GIALLA · idrogeologico GIALLA · idraulico NESSUNA
 
@@ -13,7 +13,7 @@ mm previsti 19-20: ICON-2I 6,0 · ICON-EU 0,0 · ECMWF 0,2 · GFS 0,0 · UKMO 6,
 
 UNDER 13 + UNDER 15 · 18:30-20:00
 >> NON PREVEDIBILE · temporali possibili
-Temporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (0,0 → 6,0 mm nella fascia); pioggia comparsa entro 25 km dal campo nell'ultima ora; aria instabile (CAPE fino a 760 J/kg, soglia 400).
+Temporali possibili sul punto: allerta GIALLA per temporali; ICON-2I ha cambiato idea rispetto a ieri (0,0 → 6,0 mm nella fascia); aria instabile (CAPE fino a 760 J/kg, soglia 400).
 Si va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.
 Abbigliamento: felpa e k-way per la pioggia (13 °C previsti).
 Conferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.
@@ -35,9 +35,8 @@ Abbigliamento: felpa e k-way per la pioggia (12 °C previsti).
 Conferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.
 mm previsti 21-22: ICON-2I 2,0 · ICON-EU 0,0 · ECMWF 0,3 · GFS 1,3 · UKMO 0,4
 
-RADAR 14:30→15:30: pioggia entro 10 km: no · entro 25 km: sì · eco più vicina a 14 km verso S · area entro 100 km: 4950→7790 pixel (1 px ≈ 0,48 km). Vale nelle 3 ore prima dell'inizio; con celle in formazione non dice dove pioverà.
+RADAR 16:30→17:30: pioggia entro 10 km: no · entro 25 km: no · eco più vicina a 57 km verso NE · area entro 100 km: 4589→1239 pixel (1 px ≈ 0,48 km). Vale nelle 3 ore prima dell'inizio; con celle in formazione non dice dove pioverà.
 FULMINI: nessuna fonte leggibile in automatico. Prima di uscire e al campo guarda la mappa: https://www.lightningmaps.org/?lang=it#m=oss;t=3;s=0;o=0;b=;ts=0;y=38.1434;x=13.3508;z=9;d=2;dl=2;dc=0;
   Fulmine visto o sentito = tutti fuori dal campo, qualunque sia il verdetto.
 FONTI: bollettino ok · modelli 5/5 · radar ok
-Prossimo controllo previsto alle 17:30.
-CALENDARIO GOLEE alle 15:32: Mini Flag + Under 10 in programma (Allenamento MiniFlag 18:30-20:00) · Under 13 + Under 15 in programma (Allenamento Under 13 18:30-20:00, Allenamento Under 15 18:30-20:00) · Senior Femminile in programma (Allenamento Senior Femminile 20:30-22:00).
+CALENDARIO GOLEE alle 17:32: Mini Flag + Under 10 in programma (Allenamento MiniFlag 18:30-20:00) · Under 13 + Under 15 in programma (Allenamento Under 13 18:30-20:00, Allenamento Under 15 18:30-20:00) · Senior Femminile in programma (Allenamento Senior Femminile 20:30-22:00).
