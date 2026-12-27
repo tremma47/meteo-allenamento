@@ -1,20 +1,20 @@
 {
  "versione": 2,
- "tipo": "verdetto",
- "pianificato": "17:30",
- "fotografato": "2026-12-23 17:32",
+ "tipo": "orientativo",
+ "pianificato": "23:00",
+ "fotografato": "2026-12-27 23:25",
  "eseguito_da": "github-actions",
  "controlli": [
   "15:30",
   "17:30"
  ],
- "data": "2026-12-23",
- "controllo": "2026-12-23 17:32",
+ "data": "2026-12-28",
+ "controllo": "2026-12-28 23:25",
  "campo": "Campo sportivo Paolo Borsellino",
  "bollettino": {
-  "nome": "20261223_1451",
-  "emesso": "2026-12-23 14:51",
-  "parte": "today",
+  "nome": "20261227_1406",
+  "emesso": "2026-12-27 14:06",
+  "parte": "tomorrow",
   "zona": "Nord-Occidentale e isole Egadi e Ustica",
   "livelli": {
    "temporali": "NESSUNA",
@@ -37,132 +37,43 @@
   "UKMO"
  ],
  "modelli_errore": {},
- "radar": {
-  "fotogrammi": [
-   {
-    "ora": "16:30",
-    "entro": {
-     "10": 0,
-     "25": 0,
-     "50": 167,
-     "100": 934
-    },
-    "vicina_km": 29,
-    "direzione": "O"
-   },
-   {
-    "ora": "16:40",
-    "entro": {
-     "10": 0,
-     "25": 0,
-     "50": 0,
-     "100": 928
-    },
-    "vicina_km": 73,
-    "direzione": "NE"
-   },
-   {
-    "ora": "16:50",
-    "entro": {
-     "10": 0,
-     "25": 0,
-     "50": 0,
-     "100": 865
-    },
-    "vicina_km": 68,
-    "direzione": "NE"
-   },
-   {
-    "ora": "17:00",
-    "entro": {
-     "10": 70,
-     "25": 191,
-     "50": 191,
-     "100": 1370
-    },
-    "vicina_km": 7,
-    "direzione": "SE"
-   },
-   {
-    "ora": "17:10",
-    "entro": {
-     "10": 26,
-     "25": 199,
-     "50": 199,
-     "100": 1635
-    },
-    "vicina_km": 8,
-    "direzione": "S"
-   },
-   {
-    "ora": "17:20",
-    "entro": {
-     "10": 0,
-     "25": 0,
-     "50": 0,
-     "100": 1520
-    },
-    "vicina_km": 52,
-    "direzione": "NE"
-   },
-   {
-    "ora": "17:30",
-    "entro": {
-     "10": 12,
-     "25": 151,
-     "50": 166,
-     "100": 1640
-    },
-    "vicina_km": 9,
-    "direzione": "N"
-   }
-  ],
-  "tessere_mancanti": 0,
-  "km_per_pixel": 0.48,
-  "aggiornato": "17:30",
-  "ritardo_min": 2
- },
- "radar_errore": null,
+ "radar": null,
+ "radar_errore": "il radar esiste solo per oggi: RainViewer tiene le ultime 2 ore",
  "verdetti": [
   {
    "gruppo": "Mini Flag + Under 10",
    "fascia": "18:30-20:00",
    "regola": "piccoli",
-   "esito": "ANNULLATO",
-   "titolo": "pioggia prevista",
+   "esito": "SI FA",
+   "titolo": "",
    "motivi": [
-    "Pioggia prevista nella fascia da 3 modelli su 5 (ICON-EU, ECMWF, GFS); si annulla da 3. Nessuna allerta temporali.",
+    "Nessuna allerta temporali; pioggia prevista da 0 modelli su 5 (si annulla da 3).",
     "Decisione da comunicare entro le 15:30.",
-    "La probabilità di pioggia dei modelli non vale: con temporali possibili non sanno dire dove pioverà.",
-    "mm previsti 19-20: ICON-2I 0,0 · ICON-EU 2,5 · ECMWF 1,3 · GFS 0,8 · UKMO 0,0"
+    "Abbigliamento: felpa (13 °C previsti).",
+    "Probabilità di pioggia nella fascia 13% (scenari di 4 modelli): conferma 87%.",
+    "mm previsti 19-20: ICON-2I 0,0 · ICON-EU 0,0 · ECMWF 0,1 · GFS 0,0 · UKMO 0,0"
    ],
    "mm_per_modello": {
     "ICON-2I": 0.0,
-    "ICON-EU": 2.5,
-    "ECMWF": 1.3299999999999998,
-    "GFS": 0.8,
+    "ICON-EU": 0.0,
+    "ECMWF": 0.06,
+    "GFS": 0.0,
     "UKMO": 0.0
    },
-   "modelli_piovosi": [
-    "ICON-EU",
-    "ECMWF",
-    "GFS"
-   ],
-   "segnali": [
-    "pioggia comparsa entro 25 km dal campo nell'ultima ora"
-   ],
+   "modelli_piovosi": [],
+   "segnali": [],
    "icon2i_oggi_ieri_mm": [
     0,
     0
    ],
-   "temperatura": 12.99,
-   "abbigliamento": "felpa e k-way per la pioggia",
-   "probabilita_pioggia": 83,
-   "conferma": 0,
+   "temperatura": 13.1,
+   "abbigliamento": "felpa",
+   "probabilita_pioggia": 13,
+   "conferma": 87,
    "nota_instabilita": null,
    "coach": {
     "stato": "in_programma",
-    "letto": "20:24",
+    "letto": "23:25",
     "in_programma": [
      "Allenamento MiniFlag 18:30-20:00"
     ],
@@ -173,42 +84,35 @@
    "gruppo": "Under 13 + Under 15",
    "fascia": "18:30-20:00",
    "regola": "grandi",
-   "esito": "NON PREVEDIBILE",
-   "titolo": "temporali possibili",
+   "esito": "SI FA",
+   "titolo": "",
    "motivi": [
-    "Temporali possibili sul punto: pioggia comparsa entro 25 km dal campo nell'ultima ora.",
-    "Si va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.",
-    "Abbigliamento: felpa e k-way per la pioggia (13 °C previsti).",
-    "Conferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.",
-    "mm previsti 19-20: ICON-2I 0,0 · ICON-EU 2,5 · ECMWF 1,3 · GFS 0,8 · UKMO 0,0"
+    "Nessuna allerta arancione/rossa, nessun segnale di temporale, nessuno dei 5 modelli prevede pioggia nella fascia.",
+    "Abbigliamento: felpa (13 °C previsti).",
+    "Probabilità di pioggia nella fascia 13% (scenari di 4 modelli): conferma 87%.",
+    "mm previsti 19-20: ICON-2I 0,0 · ICON-EU 0,0 · ECMWF 0,1 · GFS 0,0 · UKMO 0,0"
    ],
    "mm_per_modello": {
     "ICON-2I": 0.0,
-    "ICON-EU": 2.5,
-    "ECMWF": 1.3299999999999998,
-    "GFS": 0.8,
+    "ICON-EU": 0.0,
+    "ECMWF": 0.06,
+    "GFS": 0.0,
     "UKMO": 0.0
    },
-   "modelli_piovosi": [
-    "ICON-EU",
-    "ECMWF",
-    "GFS"
-   ],
-   "segnali": [
-    "pioggia comparsa entro 25 km dal campo nell'ultima ora"
-   ],
+   "modelli_piovosi": [],
+   "segnali": [],
    "icon2i_oggi_ieri_mm": [
     0,
     0
    ],
-   "temperatura": 12.99,
-   "abbigliamento": "felpa e k-way per la pioggia",
-   "probabilita_pioggia": 83,
-   "conferma": null,
+   "temperatura": 13.1,
+   "abbigliamento": "felpa",
+   "probabilita_pioggia": 13,
+   "conferma": 87,
    "nota_instabilita": null,
    "coach": {
     "stato": "in_programma",
-    "letto": "20:24",
+    "letto": "23:25",
     "in_programma": [
      "Allenamento Under 13 18:30-20:00",
      "Allenamento Under 15 18:30-20:00"
@@ -220,41 +124,35 @@
    "gruppo": "Senior Femminile",
    "fascia": "20:30-22:00",
    "regola": "grandi",
-   "esito": "NON PREVEDIBILE",
-   "titolo": "temporali possibili",
+   "esito": "SI FA",
+   "titolo": "",
    "motivi": [
-    "Temporali possibili sul punto: pioggia comparsa entro 25 km dal campo nell'ultima ora.",
-    "Si va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.",
-    "Abbigliamento: felpa e k-way per la pioggia (13 °C previsti).",
-    "Conferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.",
-    "mm previsti 21-22: ICON-2I 0,0 · ICON-EU 0,8 · ECMWF 0,4 · GFS 0,8 · UKMO 0,0"
+    "Nessuna allerta arancione/rossa, nessun segnale di temporale, nessuno dei 5 modelli prevede pioggia nella fascia.",
+    "Abbigliamento: felpa (13 °C previsti).",
+    "Probabilità di pioggia nella fascia 22% (scenari di 4 modelli): conferma 78%.",
+    "mm previsti 21-22: ICON-2I 0,0 · ICON-EU 0,0 · ECMWF 0,1 · GFS 0,0 · UKMO 0,0"
    ],
    "mm_per_modello": {
     "ICON-2I": 0.0,
-    "ICON-EU": 0.7999999999999999,
-    "ECMWF": 0.4,
-    "GFS": 0.8,
+    "ICON-EU": 0.0,
+    "ECMWF": 0.06,
+    "GFS": 0.0,
     "UKMO": 0.0
    },
-   "modelli_piovosi": [
-    "ICON-EU",
-    "GFS"
-   ],
-   "segnali": [
-    "pioggia comparsa entro 25 km dal campo nell'ultima ora"
-   ],
+   "modelli_piovosi": [],
+   "segnali": [],
    "icon2i_oggi_ieri_mm": [
     0,
     0
    ],
-   "temperatura": 12.64,
-   "abbigliamento": "felpa e k-way per la pioggia",
-   "probabilita_pioggia": 67,
-   "conferma": null,
+   "temperatura": 12.7,
+   "abbigliamento": "felpa",
+   "probabilita_pioggia": 22,
+   "conferma": 78,
    "nota_instabilita": null,
    "coach": {
     "stato": "in_programma",
-    "letto": "20:24",
+    "letto": "23:25",
     "in_programma": [
      "Allenamento Senior Femminile 20:30-22:00"
     ],
@@ -265,74 +163,42 @@
    "gruppo": "Senior M",
    "fascia": "20:30-22:00",
    "regola": "grandi",
-   "esito": "NON PREVEDIBILE",
-   "titolo": "temporali possibili",
+   "esito": "SI FA",
+   "titolo": "",
    "motivi": [
-    "Temporali possibili sul punto: pioggia comparsa entro 25 km dal campo nell'ultima ora.",
-    "Si va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.",
-    "Abbigliamento: felpa e k-way per la pioggia (13 °C previsti).",
-    "Conferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.",
-    "mm previsti 21-22: ICON-2I 0,0 · ICON-EU 0,8 · ECMWF 0,4 · GFS 0,8 · UKMO 0,0"
+    "Nessuna allerta arancione/rossa, nessun segnale di temporale, nessuno dei 5 modelli prevede pioggia nella fascia.",
+    "Abbigliamento: felpa (13 °C previsti).",
+    "Probabilità di pioggia nella fascia 22% (scenari di 4 modelli): conferma 78%.",
+    "mm previsti 21-22: ICON-2I 0,0 · ICON-EU 0,0 · ECMWF 0,1 · GFS 0,0 · UKMO 0,0"
    ],
    "mm_per_modello": {
     "ICON-2I": 0.0,
-    "ICON-EU": 0.7999999999999999,
-    "ECMWF": 0.4,
-    "GFS": 0.8,
+    "ICON-EU": 0.0,
+    "ECMWF": 0.06,
+    "GFS": 0.0,
     "UKMO": 0.0
    },
-   "modelli_piovosi": [
-    "ICON-EU",
-    "GFS"
-   ],
-   "segnali": [
-    "pioggia comparsa entro 25 km dal campo nell'ultima ora"
-   ],
+   "modelli_piovosi": [],
+   "segnali": [],
    "icon2i_oggi_ieri_mm": [
     0,
     0
    ],
-   "temperatura": 12.64,
-   "abbigliamento": "felpa e k-way per la pioggia",
-   "probabilita_pioggia": 67,
-   "conferma": null,
+   "temperatura": 12.7,
+   "abbigliamento": "felpa",
+   "probabilita_pioggia": 22,
+   "conferma": 78,
    "nota_instabilita": null,
    "coach": {
     "stato": "non_tracciato",
-    "letto": "20:24"
+    "letto": "23:25"
    }
   }
  ],
- "testo": "METEO ALLENAMENTO · mercoledì 23/12/2026 · controllo delle 17:32\nCampo sportivo Paolo Borsellino · zona allerta: Nord-Occidentale e isole Egadi e Ustica\nALLERTA per il 23/12 (bollettino DPC del 23/12 14:51, parte «oggi»): temporali NESSUNA · idrogeologico NESSUNA · idraulico NESSUNA\n\nMINI FLAG + UNDER 10 · 18:30-20:00\n>> ANNULLATO · pioggia prevista\nPioggia prevista nella fascia da 3 modelli su 5 (ICON-EU, ECMWF, GFS); si annulla da 3. Nessuna allerta temporali.\nDecisione da comunicare entro le 15:30.\nLa probabilità di pioggia dei modelli non vale: con temporali possibili non sanno dire dove pioverà.\nmm previsti 19-20: ICON-2I 0,0 · ICON-EU 2,5 · ECMWF 1,3 · GFS 0,8 · UKMO 0,0\n\nUNDER 13 + UNDER 15 · 18:30-20:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: pioggia comparsa entro 25 km dal campo nell'ultima ora.\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (13 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 19-20: ICON-2I 0,0 · ICON-EU 2,5 · ECMWF 1,3 · GFS 0,8 · UKMO 0,0\n\nSENIOR FEMMINILE · 20:30-22:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: pioggia comparsa entro 25 km dal campo nell'ultima ora.\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (13 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 21-22: ICON-2I 0,0 · ICON-EU 0,8 · ECMWF 0,4 · GFS 0,8 · UKMO 0,0\n\nSENIOR M · 20:30-22:00\n>> NON PREVEDIBILE · temporali possibili\nTemporali possibili sul punto: pioggia comparsa entro 25 km dal campo nell'ultima ora.\nSi va al campo sapendo che può diluviare: radar pulito e modelli bassi non valgono quando le celle nascono sul posto. Si annulla solo per fulmini: FULMINI VISTI O SENTITI = STOP.\nAbbigliamento: felpa e k-way per la pioggia (13 °C previsti).\nConferma non calcolabile: con temporali possibili i modelli non sanno dire dove pioverà.\nmm previsti 21-22: ICON-2I 0,0 · ICON-EU 0,8 · ECMWF 0,4 · GFS 0,8 · UKMO 0,0\n\nRADAR 16:30→17:30: pioggia entro 10 km: sì · entro 25 km: sì · eco più vicina a 9 km verso N · area entro 100 km: 934→1640 pixel (1 px ≈ 0,48 km). Vale nelle 3 ore prima dell'inizio; con celle in formazione non dice dove pioverà.\nFULMINI: nessuna fonte leggibile in automatico. Prima di uscire e al campo guarda la mappa: https://www.lightningmaps.org/?lang=it#m=oss;t=3;s=0;o=0;b=;ts=0;y=38.1434;x=13.3508;z=9;d=2;dl=2;dc=0;\n  Fulmine visto o sentito = tutti fuori dal campo, qualunque sia il verdetto.\nFONTI: bollettino ok · modelli 5/5 · radar ok",
+ "testo": "METEO ALLENAMENTO · lunedì 28/12/2026 · controllo delle 23:25\nCampo sportivo Paolo Borsellino · zona allerta: Nord-Occidentale e isole Egadi e Ustica\nALLERTA per il 28/12 (bollettino DPC del 27/12 14:06, parte «domani»): temporali NESSUNA · idrogeologico NESSUNA · idraulico NESSUNA\n\nMINI FLAG + UNDER 10 · 18:30-20:00\n>> SI FA\nNessuna allerta temporali; pioggia prevista da 0 modelli su 5 (si annulla da 3).\nDecisione da comunicare entro le 15:30.\nAbbigliamento: felpa (13 °C previsti).\nProbabilità di pioggia nella fascia 13% (scenari di 4 modelli): conferma 87%.\nmm previsti 19-20: ICON-2I 0,0 · ICON-EU 0,0 · ECMWF 0,1 · GFS 0,0 · UKMO 0,0\n\nUNDER 13 + UNDER 15 · 18:30-20:00\n>> SI FA\nNessuna allerta arancione/rossa, nessun segnale di temporale, nessuno dei 5 modelli prevede pioggia nella fascia.\nAbbigliamento: felpa (13 °C previsti).\nProbabilità di pioggia nella fascia 13% (scenari di 4 modelli): conferma 87%.\nmm previsti 19-20: ICON-2I 0,0 · ICON-EU 0,0 · ECMWF 0,1 · GFS 0,0 · UKMO 0,0\n\nSENIOR FEMMINILE · 20:30-22:00\n>> SI FA\nNessuna allerta arancione/rossa, nessun segnale di temporale, nessuno dei 5 modelli prevede pioggia nella fascia.\nAbbigliamento: felpa (13 °C previsti).\nProbabilità di pioggia nella fascia 22% (scenari di 4 modelli): conferma 78%.\nmm previsti 21-22: ICON-2I 0,0 · ICON-EU 0,0 · ECMWF 0,1 · GFS 0,0 · UKMO 0,0\n\nSENIOR M · 20:30-22:00\n>> SI FA\nNessuna allerta arancione/rossa, nessun segnale di temporale, nessuno dei 5 modelli prevede pioggia nella fascia.\nAbbigliamento: felpa (13 °C previsti).\nProbabilità di pioggia nella fascia 22% (scenari di 4 modelli): conferma 78%.\nmm previsti 21-22: ICON-2I 0,0 · ICON-EU 0,0 · ECMWF 0,1 · GFS 0,0 · UKMO 0,0\n\nRADAR: NON DISPONIBILE (il radar esiste solo per oggi: RainViewer tiene le ultime 2 ore).\nFULMINI: nessuna fonte leggibile in automatico. Prima di uscire e al campo guarda la mappa: https://www.lightningmaps.org/?lang=it#m=oss;t=3;s=0;o=0;b=;ts=0;y=38.1434;x=13.3508;z=9;d=2;dl=2;dc=0;\n  Fulmine visto o sentito = tutti fuori dal campo, qualunque sia il verdetto.\nFONTI: bollettino ok · modelli 5/5 · radar NO",
  "decisione_alle": null,
- "prossimo_controllo": null,
+ "prossimo_controllo": "15:30",
  "prossimi_allenamenti": [
-  {
-   "data": "2026-12-23",
-   "giorno": "mercoledì",
-   "gruppi": [
-    {
-     "nome": "Mini Flag + Under 10",
-     "inizio": "18:30",
-     "fine": "20:00"
-    },
-    {
-     "nome": "Under 13 + Under 15",
-     "inizio": "18:30",
-     "fine": "20:00"
-    },
-    {
-     "nome": "Senior Femminile",
-     "inizio": "20:30",
-     "fine": "22:00"
-    },
-    {
-     "nome": "Senior M",
-     "inizio": "20:30",
-     "fine": "22:00"
-    }
-   ]
-  },
   {
    "data": "2026-12-28",
    "giorno": "lunedì",
@@ -462,33 +328,59 @@
      "fine": "22:00"
     }
    ]
+  },
+  {
+   "data": "2027-01-13",
+   "giorno": "mercoledì",
+   "gruppi": [
+    {
+     "nome": "Mini Flag + Under 10",
+     "inizio": "18:30",
+     "fine": "20:00"
+    },
+    {
+     "nome": "Under 13 + Under 15",
+     "inizio": "18:30",
+     "fine": "20:00"
+    },
+    {
+     "nome": "Senior Femminile",
+     "inizio": "20:30",
+     "fine": "22:00"
+    },
+    {
+     "nome": "Senior M",
+     "inizio": "20:30",
+     "fine": "22:00"
+    }
+   ]
   }
  ],
  "calendario": {
-  "letto": "20:24",
+  "letto": "23:25",
   "scheda": "https://golee.it/clubs/sharks-football-asd",
   "errore": null,
   "allenamenti_oggi": [
    {
-    "data": "2026-12-23",
+    "data": "2026-12-28",
     "inizio": "18:30",
     "fine": "20:00",
     "titolo": "Allenamento MiniFlag"
    },
    {
-    "data": "2026-12-23",
+    "data": "2026-12-28",
     "inizio": "18:30",
     "fine": "20:00",
     "titolo": "Allenamento Under 13"
    },
    {
-    "data": "2026-12-23",
+    "data": "2026-12-28",
     "inizio": "18:30",
     "fine": "20:00",
     "titolo": "Allenamento Under 15"
    },
    {
-    "data": "2026-12-23",
+    "data": "2026-12-28",
     "inizio": "20:30",
     "fine": "22:00",
     "titolo": "Allenamento Senior Femminile"
